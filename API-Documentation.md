@@ -6,7 +6,7 @@ All requests should at least return a HTTP status.
 
 * `GET` `/api/user/{username}`
   * Returns the user object from the database.
-  * `[UserObject](https://github.com/garden-stream/garden/wiki/Types#userobject)`
+  * [`UserObject`](https://github.com/garden-stream/garden/wiki/Types#userobject)
 
 * `GET` `/api/user/{username}/followers`
   * Returns an array containing all users "following" the specified user.
