@@ -55,7 +55,7 @@ token: <String>
 # Posts Endpoint
 
 * **`PUT`** `/api/post/{id}`
-  * Requires auth. Requires body of [`PostObject`](https://github.com/garden-stream/garden/wiki/Structures#postobject). Updates specified post with given `content` and `contentType`. Returns user object for current user. (What?)
+  * Requires auth. Requires body of [`PostObject`](https://github.com/garden-stream/garden/wiki/Structures#postobject). Updates specified post with given `content` and `contentType`. Returns post object of updated post.
   * [`PostObject`](https://github.com/garden-stream/garden/wiki/Structures#postobject)
 
 * **`POST`** `/api/post`
