@@ -1,7 +1,15 @@
-## UserObject
+# PostObject
 
     {
-      username: string;
-      isCool: boolean;
-      etc: Array<string>;
+      contentType: string,
+      content: string,
+    }
+
+# UserObject
+
+    {
+      username: string,
+      following: [string],
+      followers: [string],
+      posts: [PostObject]
     }
