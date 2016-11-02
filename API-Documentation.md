@@ -20,7 +20,7 @@ All requests should at least return a HTTP status.
 
 * **`GET`** `/api/user/{username}/posts`
   * Returns an array containing all posts by the specified user.
-  * `[PostObject]`
+  * [`[PostObject]`](https://github.com/garden-stream/garden/wiki/Types#postobject)
 
 * **`POST`** `/api/user/{_id}/follow`
   * Requires auth. Adds the specified user to the current user's "following" list. Returns user object for followed user.
@@ -44,4 +44,4 @@ All requests should at least return a HTTP status.
 
 * **`GET`** `/api/feed`
   * Requires auth. Returns an array of posts for all users followed by the authenticated user.
-  * [`PostObject`](https://github.com/garden-stream/garden/wiki/Types#postobject)
+  * [`[PostObject]`](https://github.com/garden-stream/garden/wiki/Types#postobject)
