@@ -11,7 +11,7 @@ username: <String>
 token: <String>
 ```
 
- **`POST`** `/api/auth/signup`
+* **`POST`** `/api/auth/signup`
   * Expects a `username` and `password` in the body
   * Validates against [`UserObject`](https://github.com/garden-stream/garden/wiki/Structures#userobject) collection to login.
   * Returns 
